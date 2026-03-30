@@ -96,7 +96,7 @@ export default function App() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-brand-yellow text-brand-dark px-6 py-3.5 rounded-full font-bold text-sm shadow-lg hover:bg-yellow-500 transition-colors"
             >
-              👉 Fale com um especialista
+              Fale com um especialista
             </motion.a>
           </div>
         </section>
@@ -107,7 +107,7 @@ export default function App() {
             <div className="h-1 w-12 bg-brand-yellow rounded-full" />
             <h2 className="text-xs font-bold uppercase tracking-widest text-gray-500">Sobre Nós</h2>
           </div>
-          <h3 className="text-xl font-bold text-brand-dark mb-4">Mais de 10 anos de excelência</h3>
+          <h3 className="text-xl font-bold text-brand-dark mb-4">Mais de 20 anos de excelência</h3>
           <p className="text-sm text-gray-600 leading-relaxed">
             A Óticas Lumax cuida da sua visão com excelência. Trabalhamos com curadoria especializada, 
             selecionando produtos de alta qualidade para garantir conforto visual, estilo e confiança em cada escolha.
@@ -286,7 +286,7 @@ export default function App() {
                   </div>
                 </div>
                 <div className="flex-1">
-                  <h3 className="text-2xl font-bold mb-1 text-brand-dark">ALLIEVO by JD</h3>
+                  <h3 className="text-2xl font-bold mb-1 text-brand-dark">Destefanii Eyewear</h3>
                   <p className="text-[10px] font-bold uppercase tracking-widest mb-3 opacity-60">Linha Feminina</p>
                   <p className="text-sm leading-relaxed mb-4 text-gray-600">
                     Assinada por Julia Destefani, trazendo estilo, autenticidade e delicadeza. 
@@ -314,7 +314,7 @@ export default function App() {
                 <MapPin className="w-8 h-8 text-brand-dark" />
               </div>
               <h2 className="text-2xl font-bold text-brand-dark mb-2">Nossa Localização</h2>
-              <p className="text-gray-600">Rua Santana, Centro, 691</p>
+              <p className="text-gray-600">Rua Coronel Levino Ribeiro, Centro, 691</p>
               <p className="text-sm text-gray-400 mt-1">Venha nos visitar e conhecer nossa loja física.</p>
             </motion.div>
 
