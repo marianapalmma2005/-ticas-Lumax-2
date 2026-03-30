@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Open Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Poppins", sans-serif;
+  
+  --color-brand-yellow: #FFC107;
+  --color-brand-dark: #2B2B2B;
+  --color-brand-light: #F5F5F5;
+}
+
+body {
+  @apply bg-brand-light text-brand-dark antialiased font-sans;
+}
+
+h1, h2, h3, h4 {
+  @apply font-display;
+}
